@@ -1,5 +1,10 @@
 # Exact periods and preperiods for the subtraction games {a, a+p, 2p−a}
 
+## Paper and archived Lean sources
+
+- [Preprint (Zenodo DOI 10.5281/zenodo.25294953)](https://doi.org/10.5281/zenodo.25294953)
+- [U10 Lean archive (Zenodo DOI 10.5281/zenodo.25242933)](https://doi.org/10.5281/zenodo.25242933), with Lean 4.33.1 sources and reproduction instructions.
+
 ## Checking the proofs
 
 This source package uses Lean 4.36.0 and its bundled libraries. There are no external packages, cached oleans or proof stubs. In this directory, run `bash verify.sh`. The script expects the toolchain under the standard elan toolchain directory. Alternatively set LEAN_BIN to the absolute path of the bin directory of an installed Lean 4.36.0. The script checks the version, builds WS2Full, prints the dependencies of twelve declarations and writes audit.txt.
